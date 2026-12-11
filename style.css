@@ -1,0 +1,138 @@
+/* ---------- Fonts ---------- */
+@font-face {
+  font-family: "Haas Thin";
+  src: url("fonts/NHaasGroteskDSPro-25Th.otf");
+}
+
+@font-face {
+  font-family: "Haas UltraThin";
+  src: url("fonts/NHaasGroteskDSPro-15UltTh.otf");
+}
+
+/* ---------- Basics ---------- */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #fae0e4;          /* pink background */
+  color: #1a1a1a;
+  font-family: "Haas Thin", sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* ---------- Layout ---------- */
+nav, main {
+  width: 90%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+header {
+  border-bottom: 1px solid #1a1a1a;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+  padding: 20px 0;
+}
+
+nav .logo {
+  margin-right: auto;            /* pushes the other links to the right */
+}
+
+main {
+  padding: 40px 0 80px;
+}
+
+/* ---------- Text ---------- */
+h1 {
+  font-family: "Haas UltraThin", sans-serif;
+  font-weight: normal;
+  font-size: 72px;
+  line-height: 1.1;
+  margin: 0 0 16px;
+}
+
+h2 {
+  font-weight: normal;
+  font-size: 20px;
+  margin-top: 48px;
+}
+
+.intro {
+  font-size: 22px;
+}
+
+.label {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+/* ---------- Links ---------- */
+a {
+  color: #1a1a1a;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Project list on home page ---------- */
+.project-list {
+  list-style: none;
+  padding: 0;
+}
+
+.project-list a {
+  display: block;
+  padding: 16px 0;
+  border-bottom: 1px solid #1a1a1a;
+  font-family: "Haas UltraThin", sans-serif;
+  font-size: 32px;
+  transition: padding-left 0.2s;   /* small slide animation */
+}
+
+.project-list a:hover {
+  padding-left: 12px;
+  text-decoration: none;
+}
+
+.num {
+  font-family: "Haas Thin", sans-serif;
+  font-size: 14px;
+  margin-right: 12px;
+}
+
+/* ---------- Sketches and images ---------- */
+.sketch {
+  margin-top: 32px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.sketch canvas,
+.sketch iframe,
+img {
+  max-width: 100%;
+  height: auto;
+  border: 0;
+  border-radius: 4px;
+}
+
+.sketch iframe {
+  aspect-ratio: 1 / 1;
+}
+
+/* ---------- Previous / Next ---------- */
+.pager {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
